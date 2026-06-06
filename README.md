@@ -45,29 +45,9 @@ This system analyzes caregiver reviews using natural language processing to gene
 - [WordCloud](https://github.com/amueller/word_cloud) — review visualization
 - [Faker](https://faker.readthedocs.io/) — synthetic demo data
 
----
-
-## Getting Started
-
-**1. Clone the repo**
-```bash
-git clone https://github.com/<your-username>/trust-analytics.git
-cd trust-analytics
-```
-
-**2. Install dependencies**
-```bash
-pip install -r requirements.txt
-```
-
-**3. Run the dashboard**
-```bash
-streamlit run app.py
-```
 
 Open [http://localhost:8501](http://localhost:8501) in your browser.
 
----
 
 ## Project Structure
 
